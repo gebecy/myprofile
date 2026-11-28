@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-11-28T00:46:34.390479+00:00",
+  "updated_at": "2026-11-28T23:02:41.552105+00:00",
   "games": [
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "playtime_2weeks": 1137,
-      "playtime_forever": 10896
+      "playtime_2weeks": 981,
+      "playtime_forever": 10935
     },
     {
       "appid": 2235200,
       "name": "Neon Abyss 2",
-      "playtime_2weeks": 239,
-      "playtime_forever": 3856
+      "playtime_2weeks": 324,
+      "playtime_forever": 3940
     },
     {
-      "appid": 2504970,
-      "name": "Below the Stone Demo",
-      "playtime_2weeks": 134,
-      "playtime_forever": 149
+      "appid": 2337200,
+      "name": "Ratopia Demo",
+      "playtime_2weeks": 71,
+      "playtime_forever": 71
     }
   ]
 }
