@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-05T00:19:29.376344+00:00",
+  "updated_at": "2026-12-05T23:33:14.528552+00:00",
   "games": [
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "playtime_2weeks": 452,
-      "playtime_forever": 11000
+      "playtime_2weeks": 404,
+      "playtime_forever": 11003
     },
     {
       "appid": 2235200,
       "name": "Neon Abyss 2",
-      "playtime_2weeks": 324,
+      "playtime_2weeks": 281,
       "playtime_forever": 3940
     },
     {
-      "appid": 2337200,
-      "name": "Ratopia Demo",
-      "playtime_2weeks": 71,
-      "playtime_forever": 71
+      "appid": 1062090,
+      "name": "Timberborn",
+      "playtime_2weeks": 41,
+      "playtime_forever": 3876
     }
   ]
 }
