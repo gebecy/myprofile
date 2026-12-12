@@ -1,23 +1,11 @@
 {
-  "updated_at": "2026-12-11T08:43:05.362990+00:00",
+  "updated_at": "2026-12-12T08:58:47.849075+00:00",
   "games": [
-    {
-      "appid": 2235200,
-      "name": "Neon Abyss 2",
-      "playtime_2weeks": 144,
-      "playtime_forever": 3940
-    },
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "playtime_2weeks": 142,
-      "playtime_forever": 11003
-    },
-    {
-      "appid": 1062090,
-      "name": "Timberborn",
-      "playtime_2weeks": 41,
-      "playtime_forever": 3876
+      "playtime_2weeks": 148,
+      "playtime_forever": 11044
     }
   ]
 }
