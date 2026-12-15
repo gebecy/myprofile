@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-14T07:15:30.064978+00:00",
+  "updated_at": "2026-12-15T13:32:07.749744+00:00",
   "games": [
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "playtime_2weeks": 114,
-      "playtime_forever": 11093
+      "playtime_2weeks": 158,
+      "playtime_forever": 11137
     }
   ]
 }
