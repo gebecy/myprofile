@@ -1,11 +1,17 @@
 {
-  "updated_at": "2026-12-18T21:22:50.386104+00:00",
+  "updated_at": "2026-12-19T20:39:27.413824+00:00",
   "games": [
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "playtime_2weeks": 495,
-      "playtime_forever": 11495
+      "playtime_2weeks": 765,
+      "playtime_forever": 11769
+    },
+    {
+      "appid": 1621690,
+      "name": "Core Keeper",
+      "playtime_2weeks": 5,
+      "playtime_forever": 6708
     }
   ]
 }
