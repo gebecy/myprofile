@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-29T01:20:02.842538+00:00",
+  "updated_at": "2026-12-29T22:54:38.383432+00:00",
   "games": [
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "playtime_2weeks": 1424,
+      "playtime_2weeks": 1337,
       "playtime_forever": 12562
+    },
+    {
+      "appid": 753640,
+      "name": "Outer Wilds",
+      "playtime_2weeks": 320,
+      "playtime_forever": 320
     },
     {
       "appid": 3369350,
       "name": "DRAPLINE 体験版",
       "playtime_2weeks": 15,
       "playtime_forever": 15
-    },
-    {
-      "appid": 1621690,
-      "name": "Core Keeper",
-      "playtime_2weeks": 5,
-      "playtime_forever": 6708
     }
   ]
 }
