@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-30T23:45:23.581433+00:00",
+  "updated_at": "2026-12-31T22:54:41.873848+00:00",
   "games": [
     {
       "appid": 2868840,
       "name": "Slay the Spire 2",
-      "playtime_2weeks": 1280,
-      "playtime_forever": 12562
+      "playtime_2weeks": 1214,
+      "playtime_forever": 12615
     },
     {
       "appid": 753640,
       "name": "Outer Wilds",
-      "playtime_2weeks": 912,
-      "playtime_forever": 912
+      "playtime_2weeks": 1075,
+      "playtime_forever": 1075
     },
     {
       "appid": 3369350,
